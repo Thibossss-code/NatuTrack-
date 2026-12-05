@@ -3,69 +3,86 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NatuTrack - Natural Wellness, Herbs & Healing Food Menus</title>
+<title>NatuTrack - Nature's Diamonds</title>
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-  body{background:#F7F3EB;color:#1A2E1A}
-  header{display:flex;justify-content:space-between;align-items:center;padding:12px 15px;background:#fff;position:sticky;top:0;z-index:10;flex-wrap:wrap;gap:10px}
-  .logo{font-weight:900;font-size:20px;color:#2E6B34;line-height:1} .logo span{color:#E67E22}
-  nav{display:flex;gap:12px;flex-wrap:wrap}
-  nav a{text-decoration:none;color:#1A2E1A;font-weight:600;font-size:13px}
-  .btn{background:#2E6B34;color:#fff;padding:12px 20px;border:none;border-radius:30px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;text-align:center;font-size:14px}
-  .btn-orange{background:#E67E22} .btn-whats{background:#25D366} .btn-tele{background:#0088cc}
-  .hero{background:#1A3A1F;color:#fff;padding:40px 20px;text-align:center;border-radius:0 0 30px 30px}
-  .hero h1{font-size:34px;line-height:1.1} .hero p{margin:15px 0;opacity:.9}
-  .search{max-width:500px;margin:20px auto;display:flex;background:#fff;border-radius:30px;overflow:hidden;padding:5px}
-  .search input{flex:1;border:none;padding:12px;outline:none;min-width:0} .search button{background:#E67E22;color:#fff;border:none;padding:12px 18px;border-radius:25px;white-space:nowrap}
-  .section{padding:30px 20px;max-width:1100px;margin:auto}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-  .card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 3px 12px rgba(0,0,0,.07)}
-  .card h3{margin-bottom:6px} .card p{font-size:13px;color:#555;line-height:1.5}
-  .price{font-size:20px;font-weight:900;color:#2E6B34;margin:10px 0}
-  .tag{display:inline-block;background:#E8F5E9;color:#2E6B34;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:700}
-  .contact-box{background:#fff;border-radius:20px;padding:20px;text-align:center}
-  .footer{background:#1A3A1F;color:#fff;text-align:center;padding:25px;margin-top:20px}
-  @media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr 1fr} .hero h1{font-size:52px}}
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background:#0a1a0a; color:#fff; text-align:center; }
+.hero { padding:60px 20px; background: linear-gradient(180deg, #0a1a0a, #123512); }
+.hero h1 { font-size:48px; color:#FFD700; letter-spacing:2px; }
+.hero h1 span { color:#fff; }
+.hero p { margin:15px 0; font-size:18px; color:#d4ffd4; }
+.badge { display:inline-block; background:#FFD700; color:#000; padding:8px 20px; border-radius:20px; font-weight:bold; margin:10px 0; }
+.btn { display:inline-block; background:#FFD700; color:#000; padding:16px 32px; border-radius:30px; font-weight:bold; font-size:18px; text-decoration:none; margin:20px 0; }
+.btn2 { display:inline-block; border:2px solid #FFD700; color:#FFD700; padding:14px 28px; border-radius:30px; font-weight:bold; text-decoration:none; margin:10px; }
+.grid { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:40px 20px; }
+.card { background:#1a2e1a; border:1px solid #2d4a2d; border-radius:16px; padding:25px; width:300px; text-align:left; }
+.card h3 { color:#FFD700; margin-bottom:10px; }
+.card p { color:#ccc; font-size:15px; line-height:1.6; }
+.card a { color:#FFD700; font-weight:bold; text-decoration:none; display:block; margin-top:15px; }
+.section { padding:40px 20px; }
+.section h2 { color:#FFD700; margin-bottom:15px; }
+.footer { padding:30px; color:#888; font-size:14px; }
 </style>
 </head>
 <body>
-<header><div class="logo">Natu<span>Track</span> 🌿</div><nav><a href="#illness">By Illness</a><a href="#herbs">Herbs</a><a href="#shop">PDF Shop</a></nav><a class="btn" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">Shop PDFs</a></header>
 
 <div class="hero">
-  <span style="background:#E67E22;padding:6px 12px;border-radius:20px;font-size:12px">🌿 100% NATURAL • WORLDWIDE</span>
-  <h1 style="margin-top:15px">Heal Naturally.<br>Eat With Purpose.</h1>
-  <p>Herb recipes + 7-Day healing food menus for your specific illness. Download your PDF today.</p>
-  <div class="search"><input placeholder="Search illness... e.g. Diabetes"><button>Search</button></div>
-  <p style="font-size:13px">Popular: Diabetes • High Blood Pressure • Arthritis • Gut Health</p>
-  <div style="margin-top:15px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-    <a class="btn btn-whats" href="https://wa.me/27611740207?text=Hi%20NatuTrack!%20I%20want%20a%20healing%20food%20menu" target="_blank">💬 WhatsApp Us</a>
-    <a class="btn btn-tele" href="https://t.me/TrackerSymptomsBot" target="_blank">✈️ Track Symptoms on Telegram</a>
+  <div class="badge">🌍 WORLDWIDE • DIGITAL GUIDES</div>
+  <h1>NATU<span>TRACK</span></h1>
+  <p>Nature's Diamonds • Grown 24/7</p>
+  <p><b>Turmeric • Moringa • Sea Moss</b></p>
+  <p>Natural healing guides for Energy, Sleep, Joints, Blood Pressure, Blood Sugar & Gut Health.</p>
+  <a class="btn" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">🛒 Visit Our Store</a><br>
+  <a class="btn2" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View All 40 Guides</a>
+</div>
+
+<div class="section">
+  <h2>✨ Best Sellers</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🌿 8 Herbs Complete Collection</h3>
+      <p>All 8 super blends in one complete collection. Turmeric, Moringa, Sea Moss and more.</p>
+      <a href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View in Store →</a>
+    </div>
+    <div class="card">
+      <h3>💪 Healing Plate + Herbs</h3>
+      <p>Food as medicine. Healing meals + herbal blends for daily energy and recovery.</p>
+      <a href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View in Store →</a>
+    </div>
+    <div class="card">
+      <h3>❤️ High Blood Pressure Planner</h3>
+      <p>7-Day planner to track, eat and heal naturally. Simple daily steps.</p>
+      <a href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View in Store →</a>
+    </div>
+    <div class="card">
+      <h3>😴 Sleep + Calm Guide</h3>
+      <p>Natural sleep, stress relief and calm. Herbs for deep rest.</p>
+      <a href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View in Store →</a>
+    </div>
+    <div class="card">
+      <h3>🦴 Joints + Bones</h3>
+      <p>Natural support for joints, bones and mobility.</p>
+      <a href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View in Store →</a>
+    </div>
+    <div class="card">
+      <h3>📦 Complete Bundle</h3>
+      <p>Everything in one bundle. All guides, planners and trackers.</p>
+      <a href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View in Store →</a>
+    </div>
   </div>
 </div>
 
-<div class="section" id="illness"><h2>Shop By Illness 🩺</h2><p style="margin:8px 0 18px;color:#666">Choose your illness, get your food menu + herb plan.</p><div class="grid">
-  <div class="card"><h3>🩸 Diabetes</h3><p>Low-sugar menu, cinnamon & fenugreek guide.</p><div class="price">R99 PDF</div><a class="btn" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View Menu</a></div>
-  <div class="card"><h3>❤️ High Blood Pressure</h3><p>Low-salt menu, garlic, hibiscus & beetroot plan.</p><div class="price">R99 PDF</div><a class="btn" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View Menu</a></div>
-  <div class="card"><h3>🦴 Arthritis / Joint Pain</h3><p>Anti-inflammatory menu, turmeric & ginger.</p><div class="price">R129 PDF</div><a class="btn" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View Menu</a></div>
-  <div class="card"><h3>🌱 Gut / Bloating</h3><p>Gut-reset menu, fermented foods, peppermint.</p><div class="price">R129 PDF</div><a class="btn" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">View Menu</a></div>
-</div></div>
+<div class="section">
+  <h2>Why NatuTrack?</h2>
+  <p>✔ 100% Natural &nbsp; ✔ Instant Download &nbsp; ✔ Worldwide Access<br><br>✔ Easy Daily Plans &nbsp; ✔ Trusted Herbs</p>
+  <br>
+  <a class="btn" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">Shop Now - Worldwide</a>
+</div>
 
-<div class="section" id="herbs" style="background:#fff;border-radius:25px"><h2>Top Herb Recipes 🌿</h2><p style="margin-top:8px;color:#666">From our best-selling guide: <b>3 Herbs Guide</b> on Payhip</p><div class="grid" style="margin-top:15px">
-  <div class="card"><span class="tag">IMMUNITY</span><h3 style="margin-top:8px">Ginger + Turmeric Tea</h3><p>Boil ginger, turmeric, lemon. Drink morning. For inflammation & immunity.</p></div>
-  <div class="card"><span class="tag">ENERGY</span><h3 style="margin-top:8px">Moringa Smoothie</h3><p>Moringa, banana, spinach, honey. Energy + iron + blood sugar balance.</p></div>
-  <div class="card"><span class="tag">CALM</span><h3 style="margin-top:8px">Rooibos Calm Tea</h3><p>Rooibos, chamomile, honey. For sleep & anxiety.</p></div>
-  <div class="card"><span class="tag">GUT</span><h3 style="margin-top:8px">Garlic + Honey Tonic</h3><p>Crushed garlic in raw honey 7 days. For gut & immunity.</p></div>
-</div><div style="text-align:center;margin-top:20px"><a class="btn btn-orange" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">Get Full 3 Herbs Guide on Payhip →</a></div></div>
+<div class="footer">
+  © 2026 NatuTrack • Nature's Diamonds<br>
+  Worldwide Digital Guides • Instant Delivery
+</div>
 
-<div class="section" id="shop"><h2>Best Selling PDF Menus 📄</h2><div class="grid" style="margin-top:15px">
-  <div class="card"><h3>7-Day Diabetes Healing Menu</h3><p>Breakfast, Lunch, Dinner + Shopping List + Herb Guide</p><div class="price">R99 <span style="text-decoration:line-through;color:#999;font-size:14px">R199</span></div><a class="btn btn-orange" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">Buy PDF - Instant Download</a></div>
-  <div class="card"><h3>7-Day Blood Pressure Menu</h3><p>Low-salt recipes + Hibiscus Tea Plan + Daily Tracker</p><div class="price">R99</div><a class="btn btn-orange" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">Buy PDF</a></div>
-  <div class="card"><h3>Complete NatuTrack Bundle</h3><p>All 6 Illness Menus + 20 Herb Recipes</p><div class="price">R299 <span style="text-decoration:line-through;color:#999;font-size:14px">R594</span></div><a class="btn btn-orange" href="https://payhip.com/NatuTrackBot3HerbsGuide" target="_blank">Buy Bundle</a></div>
-  <div class="card"><h3>Custom Plan - WhatsApp Me</h3><p>Tell me your illness, I make your personal menu.</p><div class="price">R249</div><a class="btn btn-whats" href="https://wa.me/27611740207?text=Hi%20NatuTrack!%20I%20want%20a%20custom%20healing%20menu" target="_blank">Order on WhatsApp</a></div>
-</div></div>
-
-<div class="section"><div class="contact-box"><h2>Track Your Symptoms Daily 🤖</h2><p style="margin:10px;color:#555">Use our Telegram Bot to log symptoms, food & herbs every day.</p><a class="btn btn-tele" href="https://t.me/TrackerSymptomsBot" target="_blank">@TrackerSymptomsBot - Start Tracking Now</a><p style="margin-top:15px">Or WhatsApp: <a href="https://wa.me/27611740207" style="font-weight:700;color:#25D366">+27 61 174 0207</a></p></div></div>
-
-<div class="footer"><h3>NatuTrack 🌿</h3><p style="margin:10px">Natural wellness is not medical advice. Always check with your doctor.</p><p>WhatsApp: +27 61 174 0207 | Telegram: @TrackerSymptomsBot | Payhip: payhip.com/NatuTrackBot3HerbsGuide</p><p style="margin-top:10px;font-size:12px">© 2026 NatuTrack - Natural Wellness Worldwide</p></div>
 </body>
 </html>
